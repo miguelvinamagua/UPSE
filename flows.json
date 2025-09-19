@@ -56,6 +56,14 @@
         "env": []
     },
     {
+        "id": "ed7ae729140bd442",
+        "type": "tab",
+        "label": "Flow 6",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "d21e5f25cd72e12d",
         "type": "ui-base",
         "name": "My Dashboard",
@@ -2280,5 +2288,51 @@
         "wires": [
             []
         ]
+    },
+    {
+        "id": "e05ab97f41693b04",
+        "type": "inject",
+        "z": "ed7ae729140bd442",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "\"Hola UPSE\"",
+        "payload": "",
+        "payloadType": "date",
+        "x": 340,
+        "y": 220,
+        "wires": [
+            [
+                "93e416b42395bfb2"
+            ]
+        ]
+    },
+    {
+        "id": "93e416b42395bfb2",
+        "type": "debug",
+        "z": "ed7ae729140bd442",
+        "name": "debug 9",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 220,
+        "wires": []
     }
 ]
